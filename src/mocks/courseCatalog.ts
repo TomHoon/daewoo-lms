@@ -27,7 +27,7 @@ export const initialCatalog: CourseCatalog = {
     ['UI/UX 포트폴리오', 'national', 'design', '관리종료', 'daegu', 'DW-2506', '2025-07-01', '2025-11-28'],
     ['프로그래밍 기초', 'national', 'programming', '폐강', 'seoul', 'DW-2607', '2026-05-04', '2026-08-21'],
     ['컴퓨터 활용 능력', 'worker', 'computer', '모집중', 'seoul', 'DW-2608', '2026-10-01', '2026-12-24'],
-  ].map((row, index) => ({ id: `sample-${index + 1}`, courseName: row[0], occupationId: row[1], programId: row[2], status: row[3], campusId: row[4], trainingCode: row[5], startDate: row[6], endDate: row[7], courseCategory: '일반', recruitmentType: '기간확정', capacity: 20, enrolled: [4, 17, 0, 12, 20, 18, 0, 6][index], views: [132, 284, 12, 91, 238, 177, 31, 55][index], ledgerVisible: index % 2 === 0, imageName: '' })),
+  ].flatMap((row, index) => Array.from({ length: 4 }, (_, variation) => ({ id: `sample-${index + 1}-${variation}`, courseName: variation ? `${row[0]} ${variation + 1}기` : row[0], occupationId: row[1], programId: row[2], status: row[3], campusId: row[4], trainingCode: variation ? `${row[5]}-${variation + 1}` : row[5], startDate: row[6], endDate: row[7], courseCategory: '일반', recruitmentType: '기간확정', capacity: 20, enrolled: [4, 17, 0, 12, 20, 18, 0, 6][index], views: [132, 284, 12, 91, 238, 177, 31, 55][index], ledgerVisible: index % 2 === 0, imageName: '' }))),
 };
 
 export function readCatalog(): CourseCatalog {
@@ -51,5 +51,11 @@ export function courseFromPayload(payload: CourseSavePayload): CourseRecord {
     campusId: payload.campusId, trainingCode: payload.trainingCode, courseName: payload.courseName,
     courseCategory: payload.courseCategory, recruitmentType: payload.recruitmentType, startDate: payload.startDate,
     endDate: payload.endDate, capacity: payload.capacity, enrolled: 0, views: 0, ledgerVisible: false,
-    imageName: payload.representativeImage?.name ?? '' };
+    imageName: payload.representativeImage?.name ?? '', formValues: serializableValues(payload), additionalImageNames: payload.additionalImageGroups.map(group => group.map(file => file.name)) };
+}
+
+function serializableValues(payload: CourseSavePayload) {
+  const { representativeImage: _cover, additionalImageGroups: _groups, ...values } = payload;
+  void _cover; void _groups;
+  return values;
 }

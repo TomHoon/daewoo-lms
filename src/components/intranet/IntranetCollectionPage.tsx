@@ -1,0 +1,39 @@
+'use client';
+
+import { useEffect, useMemo, useState } from 'react';
+import Link from 'next/link';
+import { ArrowDown, ArrowUp, Download, Plus, Printer, Search, UserRound, X } from 'lucide-react';
+import { createPageFor, type IntranetModule } from '@/config/intranetModules';
+import { useWorkspace } from '@/hooks/useWorkspace';
+import { exportIntranetCsv, readIntranet, writeIntranet, type IntranetRecord } from '@/services/intranetService';
+import { ModuleHeader } from './ModuleHeader';
+import './intranet.css';
+
+export function IntranetCollectionPage({ module }: { module: IntranetModule }) {
+  const { showToast } = useWorkspace();
+  const [records, setRecords] = useState<IntranetRecord[]>([]);
+  const [query, setQuery] = useState(''); const [page, setPage] = useState(1);
+  const [selected, setSelected] = useState<IntranetRecord | null>(null);
+  const [editing, setEditing] = useState<IntranetRecord | null>(null);
+  const [draft, setDraft] = useState<Record<string, string>>({});
+  useEffect(() => setRecords(readIntranet(module)), [module]);
+  const filtered = useMemo(() => records.filter(row => (module.slug !== 'member-quit' || row.status === '탈퇴') && (!query || Object.values(row.values).some(value => value.toLowerCase().includes(query.toLowerCase())))), [records, query, module.slug]);
+  const visible = filtered.slice((page - 1) * 12, page * 12); const pages = Math.max(1, Math.ceil(filtered.length / 12));
+  const create = createPageFor(module.slug);
+  const headline = (record: IntranetRecord) => (module.kind === 'timeline' ? record.values['연혁'] : '') || record.values['제목'] || record.values['이름아이디'] || record.values['이름'] || record.values['페이지명'] || record.values['배너명/링크'] || record.values['단계/메뉴명'] || record.values['메뉴명'] || record.values[module.columns[0]] || module.title;
+  const persist = (next: IntranetRecord[]) => { writeIntranet(module, next); setRecords(next); };
+  const remove = (row: IntranetRecord) => { if (!window.confirm('이 항목을 삭제할까요?')) return; persist(records.filter(item => item.id !== row.id)); setSelected(null); showToast('삭제했습니다.'); };
+  const changeStatus = (row: IntranetRecord, status: string) => { persist(records.map(item => item.id === row.id ? { ...item, status } : item)); setSelected(null); showToast(`상태를 ${status}(으)로 변경했습니다.`); };
+  const move = (row: IntranetRecord, offset: number) => { const index = records.findIndex(item => item.id === row.id); const target = index + offset; if (target < 0 || target >= records.length) return; const next = [...records]; [next[index], next[target]] = [next[target], next[index]]; persist(next); };
+  const openEdit = (row: IntranetRecord) => { setEditing(row); setDraft({ ...row.values }); };
+  const saveEdit = (event: React.FormEvent) => { event.preventDefault(); if (!editing) return; persist(records.map(item => item.id === editing.id ? { ...item, values: draft } : item)); setEditing(null); setSelected(null); showToast('수정했습니다.'); };
+  const table = ['list', 'activity'].includes(module.kind);
+  return <div className="intra-page"><ModuleHeader module={module} description={`${module.group} 업무 데이터를 확인하고 관리합니다.`} action={<div className="intra-header-actions">{create && <Link className="btn primary" href={`/intranet/work/${create}`}><Plus size={16} /> 등록</Link>}<button className="btn secondary" onClick={() => exportIntranetCsv(module, filtered)}><Download size={15} /> CSV</button><button className="btn secondary" onClick={() => window.print()}><Printer size={15} /> 인쇄</button></div>} />
+    <div className="intra-list-tools"><label><Search size={16} /><input value={query} onChange={event => { setQuery(event.target.value); setPage(1); }} placeholder={`${module.title} 검색`} /></label><span>{filtered.length.toLocaleString()}건</span></div>
+    {table ? <div className="intra-table-wrap"><table className="intra-table"><thead><tr>{module.columns.filter(column => column !== '관리').map(column => <th key={column}>{column}</th>)}<th>작업</th></tr></thead><tbody>{visible.map(row => <tr key={row.id}>{module.columns.filter(column => column !== '관리').map(column => <td key={column} title={row.values[column] || ''}>{row.values[column] || '—'}</td>)}<td><button onClick={() => setSelected(row)}>상세</button></td></tr>)}</tbody></table></div> : <div className={`intra-collection intra-${module.kind}`}>{visible.map(row => <article className="intra-collection-item" key={row.id}><div className="intra-item-visual">{module.kind === 'profile' ? <UserRound size={26} /> : module.kind === 'gallery' ? <span>{module.title.slice(0, 2)}</span> : module.kind === 'timeline' ? <span className="intra-timeline-dot" /> : <span>{String(records.indexOf(row) + 1).padStart(2, '0')}</span>}</div><div className="intra-item-body"><h2>{headline(row)}</h2><p>{module.kind === 'timeline' ? [row.values['연'] && `${row.values['연']}년`, row.values['월'] && `${row.values['월']}월`, row.values['일'] && `${row.values['일']}일`].filter(Boolean).join(' ') : module.columns.slice(1, 3).map(column => row.values[column]).filter(Boolean).join(' · ') || row.createdAt}</p>{module.kind === 'hierarchy' && <small>하위 항목과 연결 설정을 확인하세요.</small>}</div><div className="intra-item-actions">{module.kind === 'sort' && <><button aria-label="위로 이동" onClick={() => move(row, -1)}><ArrowUp size={16} /></button><button aria-label="아래로 이동" onClick={() => move(row, 1)}><ArrowDown size={16} /></button></>}<button className="btn secondary" onClick={() => setSelected(row)}>상세</button></div></article>)}</div>}
+    {filtered.length === 0 && <div className="intra-empty">검색 결과가 없습니다.</div>}
+    {filtered.length > 12 && <div className="intra-pagination"><button disabled={page === 1} onClick={() => setPage(page - 1)}>이전</button><span>{page} / {pages}</span><button disabled={page >= pages} onClick={() => setPage(page + 1)}>다음</button></div>}
+    {selected && <div className="modal-backdrop" onClick={() => setSelected(null)}><section className="modal intra-detail" role="dialog" aria-modal="true" aria-label="항목 상세" onClick={event => event.stopPropagation()}><div className="intra-detail-top"><span>{module.title}</span><button className="icon-button" aria-label="닫기" onClick={() => setSelected(null)}><X size={20} /></button></div><h2>{headline(selected)}</h2><dl className="intra-detail-list">{module.columns.filter(column => column !== '관리').map(column => <div key={column}><dt>{column}</dt><dd>{selected.values[column] || '—'}</dd></div>)}</dl><div className="modal-actions">{create ? <Link className="btn secondary" href={`/intranet/work/${create}?id=${selected.id}`}>수정</Link> : <button className="btn secondary" onClick={() => openEdit(selected)}>수정</button>}{module.slug === 'member' && <button className="btn secondary" onClick={() => changeStatus(selected, '탈퇴')}>탈퇴 처리</button>}{module.slug !== 'member-quit' && <button className="btn secondary" onClick={() => remove(selected)}>삭제</button>}<button className="btn primary" onClick={() => setSelected(null)}>닫기</button></div></section></div>}
+    {editing && <div className="modal-backdrop" onClick={() => setEditing(null)}><form className="modal intra-detail" role="dialog" aria-modal="true" aria-label="항목 수정" onClick={event => event.stopPropagation()} onSubmit={saveEdit}><div className="intra-detail-top"><strong>항목 수정</strong><button type="button" className="icon-button" aria-label="닫기" onClick={() => setEditing(null)}><X size={20} /></button></div><div className="intra-inline-fields">{module.columns.filter(column => !['번호', '관리', '이미지'].includes(column)).map(column => <label key={column}>{column}<input value={draft[column] ?? ''} onChange={event => setDraft(current => ({ ...current, [column]: event.target.value }))} /></label>)}</div><div className="modal-actions"><button type="button" className="btn secondary" onClick={() => setEditing(null)}>취소</button><button className="btn primary" type="submit">저장</button></div></form></div>}
+  </div>;
+}

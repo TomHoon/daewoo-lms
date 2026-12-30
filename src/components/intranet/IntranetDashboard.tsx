@@ -1,20 +1,27 @@
 'use client';
 
-import { ChevronRight, ClipboardList, FolderOpen, Megaphone } from 'lucide-react';
-import { useWorkspace } from '@/hooks/useWorkspace';
+import { useEffect, useState } from 'react';
+import Link from 'next/link';
+import { ArrowUpRight, FolderOpen, Megaphone, Users } from 'lucide-react';
+import { intranetModule } from '@/config/intranetModules';
+import { readIntranet, type IntranetRecord } from '@/services/intranetService';
 import { Overview } from './Overview';
 import { Welcome } from './Welcome';
+import './intranet.css';
 
 export function IntranetDashboard() {
-  const { openModal } = useWorkspace();
-  const showList = (title: string) => openModal({ title, description: '등록된 글이 없습니다.', kind: 'list' });
-
-  return <>
-    <Welcome />
-    <Overview />
-    <section className="board-grid">
-      <article className="card board-card"><div className="card-heading"><div className="heading-icon orange"><Megaphone size={21} /></div><div><h2>공지사항</h2><p>인트라넷 주요 안내</p></div><button className="more" onClick={() => showList('공지사항')}>전체보기 <ChevronRight size={15} /></button></div><div className="empty"><div className="empty-icon"><ClipboardList size={32} strokeWidth={1.4} /></div><strong>등록된 공지사항이 없습니다</strong><span>새 공지사항이 등록되면 이곳에서 확인할 수 있습니다.</span></div></article>
-      <article className="card board-card"><div className="card-heading"><div className="heading-icon teal"><FolderOpen size={22} /></div><div><h2>자료실</h2><p>업무 관련 자료 및 문서</p></div><button className="more" onClick={() => showList('자료실')}>전체보기 <ChevronRight size={15} /></button></div><div className="empty"><div className="empty-icon"><FolderOpen size={32} strokeWidth={1.4} /></div><strong>등록된 자료가 없습니다</strong><span>새 자료가 등록되면 이곳에서 확인할 수 있습니다.</span></div></article>
-    </section>
-  </>;
+  const [notices, setNotices] = useState<IntranetRecord[]>([]);
+  const [files, setFiles] = useState<IntranetRecord[]>([]);
+  const [members, setMembers] = useState(0);
+  useEffect(() => {
+    const noticeModule = intranetModule('board-notice'); const fileModule = intranetModule('board-files'); const memberModule = intranetModule('member');
+    if (noticeModule) setNotices(readIntranet(noticeModule).slice(0, 4));
+    if (fileModule) setFiles(readIntranet(fileModule).slice(0, 4));
+    if (memberModule) setMembers(readIntranet(memberModule).filter(item => item.status !== '탈퇴').length);
+  }, []);
+  const widgets = [
+    { title: '공지사항', icon: Megaphone, path: '/intranet/work/board-notice', rows: notices, color: 'orange' },
+    { title: '자료실', icon: FolderOpen, path: '/intranet/work/board-files', rows: files, color: 'teal' },
+  ];
+  return <><Welcome /><section className="intra-dashboard-kpis"><Link href="/intranet/work/board-notice"><span>공지사항</span><strong>{notices.length}</strong><small>최근 게시글 확인 <ArrowUpRight size={13} /></small></Link><Link href="/intranet/work/board-files"><span>자료실</span><strong>{files.length}</strong><small>업무 자료 확인 <ArrowUpRight size={13} /></small></Link><Link href="/intranet/work/member"><span>활성 회원</span><strong>{members}</strong><small>회원 목록 보기 <Users size={13} /></small></Link></section><Overview /><section className="board-grid">{widgets.map(widget => <article className="card board-card" key={widget.title}><div className="card-heading"><div className={`heading-icon ${widget.color}`}><widget.icon size={21} /></div><div><h2>{widget.title}</h2><p>최근 등록된 항목</p></div><Link className="more" href={widget.path}>전체보기 <ArrowUpRight size={15} /></Link></div><div className="intra-dashboard-posts">{widget.rows.map(row => <Link href={widget.path} key={row.id}><strong>{row.values['제목'] || '제목 없음'}</strong><span>{row.values['등록일'] || row.createdAt}</span></Link>)}</div></article>)}</section></>;
 }

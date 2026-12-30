@@ -1,0 +1,1155 @@
+{
+  "config": [
+    {
+      "name": "set_admin_email",
+      "label": "관리자 메일주소",
+      "type": "text"
+    },
+    {
+      "name": "meta_site_name",
+      "label": "직업학교명",
+      "type": "text"
+    },
+    {
+      "name": "meta_addr_line",
+      "label": "주소표시줄 사이트명",
+      "type": "text"
+    },
+    {
+      "name": "set_logo",
+      "label": "로고",
+      "type": "file"
+    },
+    {
+      "name": "set_logo_del",
+      "label": "로고",
+      "type": "checkbox"
+    },
+    {
+      "name": "set_stamp",
+      "label": "직인 80px*80px",
+      "type": "file"
+    },
+    {
+      "name": "set_stamp_del",
+      "label": "직인 80px*80px",
+      "type": "checkbox"
+    },
+    {
+      "name": "set_company",
+      "label": "회사명",
+      "type": "text"
+    },
+    {
+      "name": "set_zip",
+      "label": "주소",
+      "type": "text"
+    },
+    {
+      "name": "set_addr1",
+      "label": "set addr1",
+      "type": "text"
+    },
+    {
+      "name": "set_addr2",
+      "label": "set addr2",
+      "type": "text"
+    },
+    {
+      "name": "set_old_addr",
+      "label": "set old addr",
+      "type": "text"
+    },
+    {
+      "name": "set_lat_pos",
+      "label": "set lat pos",
+      "type": "text"
+    },
+    {
+      "name": "set_lon_pos",
+      "label": "set lon pos",
+      "type": "text"
+    },
+    {
+      "name": "set_tel",
+      "label": "대표연락처",
+      "type": "text"
+    },
+    {
+      "name": "set_fax",
+      "label": "팩스번호",
+      "type": "text"
+    },
+    {
+      "name": "set_ceo",
+      "label": "대표자명",
+      "type": "text"
+    },
+    {
+      "name": "set_ceo_email",
+      "label": "대표자 메일주소",
+      "type": "text"
+    },
+    {
+      "name": "set_privacy_staff",
+      "label": "개인정보보호책임자명",
+      "type": "text"
+    },
+    {
+      "name": "set_privacy_email",
+      "label": "개인정보보호책임자메일주소",
+      "type": "text"
+    },
+    {
+      "name": "set_privacy_tel",
+      "label": "개인정보보호책임자연락처",
+      "type": "text"
+    },
+    {
+      "name": "set_biz_no",
+      "label": "사업자번호",
+      "type": "text"
+    },
+    {
+      "name": "set_tsbuy_no",
+      "label": "통신판매업신고번호",
+      "type": "text"
+    },
+    {
+      "name": "meta_keyword",
+      "label": "메타 키워드",
+      "type": "text"
+    },
+    {
+      "name": "meta_desc",
+      "label": "사이트 설명",
+      "type": "text"
+    },
+    {
+      "name": "set_site_license",
+      "label": "회원약관",
+      "type": "textarea"
+    },
+    {
+      "name": "set_site_privacy",
+      "label": "개인정보보호정책",
+      "type": "textarea"
+    },
+    {
+      "name": "set_admin_lev",
+      "label": "관리자 접근레벨",
+      "type": "select-one"
+    },
+    {
+      "name": "set_manager_lev",
+      "label": "학생관리 접근레벨",
+      "type": "select-one"
+    },
+    {
+      "name": "set_ssn_use",
+      "label": "회원관련 페이지주민번호 사용여부",
+      "type": "select-one"
+    },
+    {
+      "name": "set_email_use",
+      "label": "회원관련 페이지메일주소 사용여부",
+      "type": "select-one"
+    },
+    {
+      "name": "set_direct_join",
+      "label": "가입방법",
+      "type": "select-one"
+    },
+    {
+      "name": "set_join_point",
+      "label": "회원가입 포인트",
+      "type": "text"
+    },
+    {
+      "name": "set_login_point",
+      "label": "로그인 포인트",
+      "type": "text"
+    },
+    {
+      "name": "admin_notice_use",
+      "label": "서버공지 사용여부",
+      "type": "select-one"
+    },
+    {
+      "name": "direct_quit_del",
+      "label": "탈퇴시 정보 바로삭제",
+      "type": "select-one"
+    },
+    {
+      "name": "zip_doro_addr",
+      "label": "도로명주소 사용여부",
+      "type": "select-one"
+    },
+    {
+      "name": "zip_old_addr",
+      "label": "이전주소 사용여부",
+      "type": "select-one"
+    },
+    {
+      "name": "zip_first_set",
+      "label": "주소찾기방법 우선설정",
+      "type": "select-one"
+    },
+    {
+      "name": "auto_login_use",
+      "label": "자동로그인 사용여부",
+      "type": "select-one"
+    },
+    {
+      "name": "ssl_use",
+      "label": "SSL 사용여부",
+      "type": "select-one"
+    },
+    {
+      "name": "ssl_port",
+      "label": "SSL 포트",
+      "type": "text"
+    },
+    {
+      "name": "set_sms_id",
+      "label": "SMS ID",
+      "type": "text"
+    },
+    {
+      "name": "set_sms_pw",
+      "label": "SMS PW",
+      "type": "text"
+    },
+    {
+      "name": "set_sms_sender",
+      "label": "SMS 발신번호",
+      "type": "text"
+    },
+    {
+      "name": "set_sms_taker",
+      "label": "SMS 수신번호",
+      "type": "text"
+    },
+    {
+      "name": "set_lms_use",
+      "label": "LMS 사용",
+      "type": "checkbox"
+    },
+    {
+      "name": "inspect_use",
+      "label": "사이트점검 여부",
+      "type": "checkbox"
+    },
+    {
+      "name": "inspect_sdate_ymd",
+      "label": "사이트점검 시작일자",
+      "type": "text"
+    },
+    {
+      "name": "inspect_sdate_h",
+      "label": "사이트점검 시작일자",
+      "type": "select-one"
+    },
+    {
+      "name": "inspect_sdate_i",
+      "label": "사이트점검 시작일자",
+      "type": "select-one"
+    },
+    {
+      "name": "inspect_edate_ymd",
+      "label": "사이트점검 종료일자",
+      "type": "text"
+    },
+    {
+      "name": "inspect_edate_h",
+      "label": "사이트점검 종료일자",
+      "type": "select-one"
+    },
+    {
+      "name": "inspect_edate_i",
+      "label": "사이트점검 종료일자",
+      "type": "select-one"
+    },
+    {
+      "name": "inspect_adm_apply",
+      "label": "관리자적용",
+      "type": "checkbox"
+    }
+  ],
+  "config-access": [
+    {
+      "name": "user_id",
+      "label": "관리자 선택",
+      "type": "select-one"
+    },
+    {
+      "name": "user_grp",
+      "label": "동일권한자 선택",
+      "type": "select-one"
+    },
+    {
+      "name": "access[]",
+      "label": "게시판",
+      "type": "checkbox"
+    }
+  ],
+  "config-levelname": [
+    {
+      "name": "ej_name",
+      "label": "레벨명",
+      "type": "text"
+    },
+    {
+      "name": "ej_level",
+      "label": "레벨",
+      "type": "text"
+    }
+  ],
+  "member-add": [
+    {
+      "name": "user_id",
+      "label": "아이디",
+      "type": "text"
+    },
+    {
+      "name": "user_level",
+      "label": "레벨",
+      "type": "select-one"
+    },
+    {
+      "name": "user_pw",
+      "label": "비밀번호",
+      "type": "password"
+    },
+    {
+      "name": "user_pw_chk",
+      "label": "비밀번호 확인",
+      "type": "password"
+    },
+    {
+      "name": "user_name",
+      "label": "이름",
+      "type": "text"
+    },
+    {
+      "name": "user_nick",
+      "label": "별명",
+      "type": "text"
+    },
+    {
+      "name": "user_birth",
+      "label": "생년월일",
+      "type": "text"
+    },
+    {
+      "name": "user_lunar",
+      "label": "생년월일",
+      "type": "checkbox"
+    },
+    {
+      "name": "user_email_id",
+      "label": "메일주소",
+      "type": "text"
+    },
+    {
+      "name": "user_email_domain",
+      "label": "메일주소",
+      "type": "text"
+    },
+    {
+      "name": "sel_email_domain",
+      "label": "메일주소",
+      "type": "select-one"
+    },
+    {
+      "name": "user_sex",
+      "label": "성별",
+      "type": "radio"
+    },
+    {
+      "name": "user_tel1",
+      "label": "대표연락처",
+      "type": "text"
+    },
+    {
+      "name": "user_tel2",
+      "label": "대표연락처",
+      "type": "text"
+    },
+    {
+      "name": "user_tel3",
+      "label": "대표연락처",
+      "type": "text"
+    },
+    {
+      "name": "user_mobile1",
+      "label": "추가연락처",
+      "type": "text"
+    },
+    {
+      "name": "user_mobile2",
+      "label": "추가연락처",
+      "type": "text"
+    },
+    {
+      "name": "user_mobile3",
+      "label": "추가연락처",
+      "type": "text"
+    },
+    {
+      "name": "user_zip",
+      "label": "주소",
+      "type": "text"
+    },
+    {
+      "name": "user_addr1",
+      "label": "user addr1",
+      "type": "text"
+    },
+    {
+      "name": "user_addr2",
+      "label": "user addr2",
+      "type": "text"
+    },
+    {
+      "name": "user_email_recep",
+      "label": "메일수신",
+      "type": "checkbox"
+    },
+    {
+      "name": "user_sms_recep",
+      "label": "SMS수신",
+      "type": "checkbox"
+    },
+    {
+      "name": "user_memo",
+      "label": "소개",
+      "type": "textarea"
+    },
+    {
+      "name": "ent_name",
+      "label": "회사명",
+      "type": "text"
+    },
+    {
+      "name": "ent_bizno_1",
+      "label": "사업자번호",
+      "type": "text"
+    },
+    {
+      "name": "ent_bizno_2",
+      "label": "사업자번호",
+      "type": "text"
+    },
+    {
+      "name": "ent_bizno_3",
+      "label": "사업자번호",
+      "type": "text"
+    },
+    {
+      "name": "ent_ceo",
+      "label": "대표자명",
+      "type": "text"
+    },
+    {
+      "name": "ent_cb_cate",
+      "label": "업태/종목",
+      "type": "text"
+    },
+    {
+      "name": "ent_rs_type",
+      "label": "업태/종목",
+      "type": "text"
+    },
+    {
+      "name": "ent_contacts_1",
+      "label": "연락처",
+      "type": "text"
+    },
+    {
+      "name": "ent_contacts_2",
+      "label": "연락처",
+      "type": "text"
+    },
+    {
+      "name": "ent_contacts_3",
+      "label": "연락처",
+      "type": "text"
+    },
+    {
+      "name": "ent_fax_1",
+      "label": "팩스",
+      "type": "text"
+    },
+    {
+      "name": "ent_fax_2",
+      "label": "팩스",
+      "type": "text"
+    },
+    {
+      "name": "ent_fax_3",
+      "label": "팩스",
+      "type": "text"
+    },
+    {
+      "name": "ent_zipcode",
+      "label": "주소",
+      "type": "text"
+    },
+    {
+      "name": "ent_addr1",
+      "label": "주소",
+      "type": "text"
+    },
+    {
+      "name": "ent_addr2",
+      "label": "주소",
+      "type": "text"
+    }
+  ],
+  "design": [
+    {
+      "name": "is_intro",
+      "label": "인트로 설정",
+      "type": "select-one"
+    },
+    {
+      "name": "wrap_width",
+      "label": "전체넓이",
+      "type": "text"
+    },
+    {
+      "name": "wrap_align",
+      "label": "정렬",
+      "type": "select-one"
+    },
+    {
+      "name": "is_header_all",
+      "label": "헤더영역",
+      "type": "select-one"
+    },
+    {
+      "name": "is_visual_all",
+      "label": "비주얼영역",
+      "type": "select-one"
+    },
+    {
+      "name": "is_footer_all",
+      "label": "푸터영역",
+      "type": "select-one"
+    },
+    {
+      "name": "m_visual_height",
+      "label": "메인/서브 비주얼높이",
+      "type": "text"
+    },
+    {
+      "name": "s_visual_height",
+      "label": "메인/서브 비주얼높이",
+      "type": "text"
+    },
+    {
+      "name": "conts_gap",
+      "label": "비주얼과 컨텐츠",
+      "type": "text"
+    },
+    {
+      "name": "footer_gap",
+      "label": "컨텐츠와 푸터",
+      "type": "text"
+    },
+    {
+      "name": "is_left",
+      "label": "출력여부",
+      "type": "select-one"
+    },
+    {
+      "name": "left_width",
+      "label": "전체넓이",
+      "type": "text"
+    },
+    {
+      "name": "left_gap",
+      "label": "좌측과 본문과의 간격",
+      "type": "text"
+    },
+    {
+      "name": "is_right",
+      "label": "출력여부",
+      "type": "select-one"
+    },
+    {
+      "name": "right_width",
+      "label": "전체넓이",
+      "type": "text"
+    },
+    {
+      "name": "right_gap",
+      "label": "우측과 본문과의 간격",
+      "type": "text"
+    },
+    {
+      "name": "is_quick",
+      "label": "출력여부",
+      "type": "select-one"
+    },
+    {
+      "name": "quick_width",
+      "label": "전체넓이",
+      "type": "text"
+    },
+    {
+      "name": "quick_top",
+      "label": "상단 위치",
+      "type": "text"
+    },
+    {
+      "name": "quick_gap",
+      "label": "전체영역과의 간격",
+      "type": "text"
+    }
+  ],
+  "design-menu-add": [
+    {
+      "name": "mn_name",
+      "label": "메뉴명",
+      "type": "text"
+    },
+    {
+      "name": "mn_use",
+      "label": "노출여부",
+      "type": "select-one"
+    },
+    {
+      "name": "mn_sub_link",
+      "label": "하위 첫번째 메뉴연결",
+      "type": "select-one"
+    },
+    {
+      "name": "mn_ssl",
+      "label": "SSL 연결",
+      "type": "checkbox"
+    },
+    {
+      "name": "mn_acc_lev",
+      "label": "접근제한레벨",
+      "type": "select-one"
+    },
+    {
+      "name": "module_link",
+      "label": "링크모듈",
+      "type": "select-one"
+    },
+    {
+      "name": "module_bbs",
+      "label": "게시판모듈",
+      "type": "select-one"
+    },
+    {
+      "name": "module_page",
+      "label": "페이지모듈",
+      "type": "select-one"
+    },
+    {
+      "name": "part_uid",
+      "label": "교육과정분류",
+      "type": "select-one"
+    },
+    {
+      "name": "class_uid",
+      "label": "교육과정분류",
+      "type": "select-one"
+    },
+    {
+      "name": "mn_img0",
+      "label": "왼쪽 타이틀 이미지",
+      "type": "file"
+    },
+    {
+      "name": "mn_img1",
+      "label": "컨텐츠 타이틀 이미지",
+      "type": "file"
+    },
+    {
+      "name": "mn_img2",
+      "label": "대메뉴 일반 이미지",
+      "type": "file"
+    },
+    {
+      "name": "mn_img3",
+      "label": "대메뉴 오버 이미지",
+      "type": "file"
+    },
+    {
+      "name": "mn_img6",
+      "label": "서브메뉴 일반 이미지",
+      "type": "file"
+    },
+    {
+      "name": "mn_img7",
+      "label": "서브메뉴 오버 이미지",
+      "type": "file"
+    },
+    {
+      "name": "mn_pg_top",
+      "label": "상단 이미지 영역(비주얼영역 HTML)",
+      "type": "textarea"
+    },
+    {
+      "name": "mn_pg_mid",
+      "label": "컨텐츠 타이틀 및현재페이지 경로 HTML",
+      "type": "textarea"
+    },
+    {
+      "name": "mn_pg_cont",
+      "label": "컨텐츠 영역 HTML",
+      "type": "textarea"
+    },
+    {
+      "name": "mn_onepage",
+      "label": "단페이지 여부",
+      "type": "select-one"
+    },
+    {
+      "name": "mn_sitemap",
+      "label": "사이트맵 노출여부",
+      "type": "select-one"
+    }
+  ],
+  "op-menu-add": [
+    {
+      "name": "op_title0",
+      "label": "메뉴명",
+      "type": "text"
+    },
+    {
+      "name": "op_use",
+      "label": "노출여부",
+      "type": "select-one"
+    }
+  ],
+  "op-link-add": [
+    {
+      "name": "op_title",
+      "label": "링크명",
+      "type": "text"
+    },
+    {
+      "name": "op_link",
+      "label": "링크주소",
+      "type": "text"
+    }
+  ],
+  "page-add": [
+    {
+      "name": "pg_title",
+      "label": "페이지명",
+      "type": "text"
+    },
+    {
+      "name": "pg_conts",
+      "label": "페이지내용",
+      "type": "textarea"
+    }
+  ],
+  "history-add": [
+    {
+      "name": "hs_year[]",
+      "label": "연혁",
+      "type": "select-one"
+    },
+    {
+      "name": "hs_month[]",
+      "label": "연혁",
+      "type": "select-one"
+    },
+    {
+      "name": "hs_day[]",
+      "label": "연혁",
+      "type": "select-one"
+    },
+    {
+      "name": "hs_text[]",
+      "label": "연혁",
+      "type": "text"
+    },
+    {
+      "name": "hs_use[]",
+      "label": "연혁",
+      "type": "select-one"
+    }
+  ],
+  "facility-add": [
+    {
+      "name": "fc_img[]",
+      "label": "시설",
+      "type": "file"
+    },
+    {
+      "name": "fc_text[]",
+      "label": "시설",
+      "type": "text"
+    },
+    {
+      "name": "fc_use[]",
+      "label": "시설",
+      "type": "select-one"
+    }
+  ],
+  "jboard-add": [
+    {
+      "name": "ej_code",
+      "label": "게시판코드",
+      "type": "text"
+    },
+    {
+      "name": "ej_name",
+      "label": "게시판명",
+      "type": "text"
+    },
+    {
+      "name": "ej_type",
+      "label": "게시판타입",
+      "type": "select-one"
+    },
+    {
+      "name": "ej_intra",
+      "label": "사용영역",
+      "type": "select-one"
+    },
+    {
+      "name": "ej_skin",
+      "label": "스킨설정",
+      "type": "select-one"
+    },
+    {
+      "name": "ej_use",
+      "label": "게시판 사용여부",
+      "type": "select-one"
+    },
+    {
+      "name": "ej_include_same",
+      "label": "인클루드 동일적용",
+      "type": "select-one"
+    },
+    {
+      "name": "ej_head_inc",
+      "label": "상단인클루드",
+      "type": "text"
+    },
+    {
+      "name": "ej_head_html",
+      "label": "상단HTML",
+      "type": "textarea"
+    },
+    {
+      "name": "ej_foot_html",
+      "label": "하단HTML",
+      "type": "textarea"
+    },
+    {
+      "name": "ej_foot_inc",
+      "label": "하단인클루드",
+      "type": "text"
+    },
+    {
+      "name": "ej_detail_same",
+      "label": "상세설정 동일적용",
+      "type": "select-one"
+    },
+    {
+      "name": "ej_cate",
+      "label": "분류",
+      "type": "textarea"
+    },
+    {
+      "name": "ej_tbl_width",
+      "label": "게시판영역 사이즈",
+      "type": "text"
+    },
+    {
+      "name": "ej_tbl_align",
+      "label": "게시판영역 정렬",
+      "type": "select-one"
+    },
+    {
+      "name": "ej_reply_use",
+      "label": "리플 사용여부",
+      "type": "select-one"
+    },
+    {
+      "name": "ej_comment_use",
+      "label": "코멘트 사용여부",
+      "type": "select-one"
+    },
+    {
+      "name": "ej_upfile_cnt",
+      "label": "첨부파일수",
+      "type": "text"
+    },
+    {
+      "name": "ej_filesize_limit",
+      "label": "첨부파일용량",
+      "type": "text"
+    },
+    {
+      "name": "ej_link_cnt",
+      "label": "링크연결수",
+      "type": "text"
+    },
+    {
+      "name": "ej_title_limit",
+      "label": "제목자르기",
+      "type": "text"
+    },
+    {
+      "name": "ej_page_no",
+      "label": "페이지당 게시물 수",
+      "type": "text"
+    },
+    {
+      "name": "ej_link_no",
+      "label": "링크 출력수",
+      "type": "text"
+    },
+    {
+      "name": "ej_img_cnt",
+      "label": "갤러리 한줄당 출력 수",
+      "type": "text"
+    },
+    {
+      "name": "ej_img_width_limit",
+      "label": "본문 이미지 제한",
+      "type": "text"
+    },
+    {
+      "name": "ej_img_width",
+      "label": "이미지 가로사이즈",
+      "type": "text"
+    },
+    {
+      "name": "ej_img_height",
+      "label": "이미지 세로사이즈",
+      "type": "text"
+    },
+    {
+      "name": "ej_new_icon",
+      "label": "새글 아이콘",
+      "type": "text"
+    },
+    {
+      "name": "ej_hot_cnt",
+      "label": "HOT 아이콘",
+      "type": "text"
+    },
+    {
+      "name": "ej_posting_point",
+      "label": "글쓰기 포인트",
+      "type": "text"
+    },
+    {
+      "name": "ej_comment_point",
+      "label": "코멘트 포인트",
+      "type": "text"
+    },
+    {
+      "name": "ej_recomm_point",
+      "label": "추천 포인트",
+      "type": "text"
+    },
+    {
+      "name": "ej_point_delete",
+      "label": "삭제시 포인트 차감",
+      "type": "checkbox"
+    },
+    {
+      "name": "ej_access_same",
+      "label": "권한설정 동일적용",
+      "type": "select-one"
+    },
+    {
+      "name": "ej_notice_lev",
+      "label": "공지쓰기 권한",
+      "type": "select-one"
+    },
+    {
+      "name": "ej_secret_lev",
+      "label": "비밀글쓰기 권한",
+      "type": "select-one"
+    },
+    {
+      "name": "ej_access_list",
+      "label": "목록보기 권한",
+      "type": "select-one"
+    },
+    {
+      "name": "ej_access_write",
+      "label": "글쓰기 권한",
+      "type": "select-one"
+    },
+    {
+      "name": "ej_access_view",
+      "label": "글보기 권한",
+      "type": "select-one"
+    },
+    {
+      "name": "ej_access_reply",
+      "label": "리플달기 권한",
+      "type": "select-one"
+    },
+    {
+      "name": "ej_access_comment",
+      "label": "코멘트쓰기 권한",
+      "type": "select-one"
+    },
+    {
+      "name": "ej_access_download",
+      "label": "다운로드 권한",
+      "type": "select-one"
+    }
+  ],
+  "banner-add": [
+    {
+      "name": "b_code",
+      "label": "배너코드",
+      "type": "text"
+    },
+    {
+      "name": "b_name",
+      "label": "배너명",
+      "type": "text"
+    },
+    {
+      "name": "b_pos",
+      "label": "배너위치",
+      "type": "select-one"
+    },
+    {
+      "name": "b_sub",
+      "label": "배너위치",
+      "type": "select-one"
+    },
+    {
+      "name": "b_img",
+      "label": "이미지",
+      "type": "file"
+    },
+    {
+      "name": "b_img1",
+      "label": "이미지",
+      "type": "file"
+    },
+    {
+      "name": "b_img2",
+      "label": "이미지",
+      "type": "file"
+    },
+    {
+      "name": "float_x",
+      "label": "플로팅 위치",
+      "type": "text"
+    },
+    {
+      "name": "float_y",
+      "label": "플로팅 위치",
+      "type": "text"
+    },
+    {
+      "name": "b_url",
+      "label": "링크",
+      "type": "text"
+    },
+    {
+      "name": "b_target",
+      "label": "링크타겟",
+      "type": "select-one"
+    },
+    {
+      "name": "b_memo",
+      "label": "설명",
+      "type": "textarea"
+    },
+    {
+      "name": "b_use",
+      "label": "사용유무",
+      "type": "checkbox"
+    }
+  ],
+  "popup-add": [
+    {
+      "name": "p_code",
+      "label": "팝업코드",
+      "type": "text"
+    },
+    {
+      "name": "p_title",
+      "label": "제목",
+      "type": "text"
+    },
+    {
+      "name": "p_window",
+      "label": "팝업형태",
+      "type": "radio"
+    },
+    {
+      "name": "p_type",
+      "label": "내용형식",
+      "type": "radio"
+    },
+    {
+      "name": "p_pos",
+      "label": "팝업위치",
+      "type": "select-one"
+    },
+    {
+      "name": "p_top",
+      "label": "상단위치",
+      "type": "text"
+    },
+    {
+      "name": "p_left",
+      "label": "좌측위치",
+      "type": "text"
+    },
+    {
+      "name": "p_width",
+      "label": "가로사이즈",
+      "type": "text"
+    },
+    {
+      "name": "p_height",
+      "label": "세로사이즈",
+      "type": "text"
+    },
+    {
+      "name": "p_start",
+      "label": "팝업시작일",
+      "type": "text"
+    },
+    {
+      "name": "p_end",
+      "label": "팝업종료일",
+      "type": "text"
+    },
+    {
+      "name": "p_use",
+      "label": "사용유무",
+      "type": "checkbox"
+    },
+    {
+      "name": "p_content",
+      "label": "p content",
+      "type": "textarea"
+    },
+    {
+      "name": "p_img",
+      "label": "이미지",
+      "type": "file"
+    },
+    {
+      "name": "p_link",
+      "label": "링크",
+      "type": "text"
+    }
+  ]
+}

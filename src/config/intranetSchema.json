@@ -1,0 +1,2594 @@
+[
+  {
+    "slug": "board-notice",
+    "title": "인트라넷 공지사항",
+    "group": "게시판",
+    "source": "/_admin/jbbs.php?ej_code=i_notice",
+    "kind": "board",
+    "columns": [
+      "번호",
+      "제목",
+      "작성자",
+      "조회",
+      "등록일"
+    ],
+    "fields": [
+      {
+        "name": "st",
+        "type": "select"
+      },
+      {
+        "name": "sv",
+        "type": "text"
+      },
+      {
+        "name": "j_tmp_passwd",
+        "type": "password"
+      },
+      {
+        "name": "j_cmt_tmp_passwd",
+        "type": "password"
+      },
+      {
+        "name": "j_tmp_move_code",
+        "type": "select"
+      },
+      {
+        "name": "j_tmp_dec_reason",
+        "type": "select"
+      }
+    ]
+  },
+  {
+    "slug": "board-files",
+    "title": "인트라넷 자료실",
+    "group": "게시판",
+    "source": "/_admin/jbbs.php?ej_code=i_pds",
+    "kind": "board",
+    "columns": [
+      "번호",
+      "제목",
+      "작성자",
+      "조회",
+      "등록일"
+    ],
+    "fields": [
+      {
+        "name": "st",
+        "type": "select"
+      },
+      {
+        "name": "sv",
+        "type": "text"
+      },
+      {
+        "name": "j_tmp_passwd",
+        "type": "password"
+      },
+      {
+        "name": "j_cmt_tmp_passwd",
+        "type": "password"
+      },
+      {
+        "name": "j_tmp_move_code",
+        "type": "select"
+      },
+      {
+        "name": "j_tmp_dec_reason",
+        "type": "select"
+      }
+    ]
+  },
+  {
+    "slug": "config",
+    "title": "기본설정",
+    "group": "환경설정",
+    "source": "/_admin/config.php",
+    "kind": "settings",
+    "columns": [
+      "관리자 메일주소",
+      "직업학교명",
+      "주소표시줄 사이트명",
+      "로고",
+      "직인 80px*80px",
+      "회사명",
+      "주소",
+      "대표연락처",
+      "팩스번호",
+      "대표자명",
+      "대표자 메일주소",
+      "개인정보보호책임자명",
+      "개인정보보호책임자메일주소",
+      "개인정보보호책임자연락처",
+      "사업자번호",
+      "통신판매업신고번호",
+      "메타 키워드",
+      "사이트 설명",
+      "회원약관",
+      "개인정보보호정책",
+      "관리자 접근레벨",
+      "학생관리 접근레벨",
+      "회원관련 페이지주민번호 사용여부",
+      "회원관련 페이지메일주소 사용여부",
+      "가입방법",
+      "회원가입 포인트",
+      "로그인 포인트",
+      "서버공지 사용여부",
+      "탈퇴시 정보 바로삭제",
+      "도로명주소 사용여부",
+      "이전주소 사용여부",
+      "주소찾기방법 우선설정",
+      "자동로그인 사용여부",
+      "SSL 사용여부",
+      "SSL 포트",
+      "SMS ID",
+      "SMS PW",
+      "SMS 발신번호",
+      "SMS 수신번호",
+      "LMS 사용",
+      "사이트점검 여부",
+      "사이트점검 시작일자",
+      "사이트점검 종료일자",
+      "관리자적용"
+    ],
+    "fields": [
+      {
+        "name": "set_admin_email",
+        "type": "text"
+      },
+      {
+        "name": "meta_site_name",
+        "type": "text"
+      },
+      {
+        "name": "meta_addr_line",
+        "type": "text"
+      },
+      {
+        "name": "set_logo",
+        "type": "file"
+      },
+      {
+        "name": "set_logo_del",
+        "type": "checkbox"
+      },
+      {
+        "name": "set_stamp",
+        "type": "file"
+      },
+      {
+        "name": "set_stamp_del",
+        "type": "checkbox"
+      },
+      {
+        "name": "set_company",
+        "type": "text"
+      },
+      {
+        "name": "set_zip",
+        "type": "text"
+      },
+      {
+        "name": "set_addr1",
+        "type": "text"
+      },
+      {
+        "name": "set_addr2",
+        "type": "text"
+      },
+      {
+        "name": "set_old_addr",
+        "type": "text"
+      },
+      {
+        "name": "set_lat_pos",
+        "type": "text"
+      },
+      {
+        "name": "set_lon_pos",
+        "type": "text"
+      },
+      {
+        "name": "set_tel",
+        "type": "text"
+      },
+      {
+        "name": "set_fax",
+        "type": "text"
+      },
+      {
+        "name": "set_ceo",
+        "type": "text"
+      },
+      {
+        "name": "set_ceo_email",
+        "type": "text"
+      },
+      {
+        "name": "set_privacy_staff",
+        "type": "text"
+      },
+      {
+        "name": "set_privacy_email",
+        "type": "text"
+      },
+      {
+        "name": "set_privacy_tel",
+        "type": "text"
+      },
+      {
+        "name": "set_biz_no",
+        "type": "text"
+      },
+      {
+        "name": "set_tsbuy_no",
+        "type": "text"
+      },
+      {
+        "name": "meta_keyword",
+        "type": "text"
+      },
+      {
+        "name": "meta_desc",
+        "type": "text"
+      },
+      {
+        "name": "set_site_license",
+        "type": "textarea"
+      },
+      {
+        "name": "set_site_privacy",
+        "type": "textarea"
+      },
+      {
+        "name": "set_admin_lev",
+        "type": "select"
+      },
+      {
+        "name": "set_manager_lev",
+        "type": "select"
+      },
+      {
+        "name": "set_ssn_use",
+        "type": "select"
+      },
+      {
+        "name": "set_email_use",
+        "type": "select"
+      },
+      {
+        "name": "set_direct_join",
+        "type": "select"
+      },
+      {
+        "name": "set_join_point",
+        "type": "text"
+      },
+      {
+        "name": "set_login_point",
+        "type": "text"
+      },
+      {
+        "name": "admin_notice_use",
+        "type": "select"
+      },
+      {
+        "name": "direct_quit_del",
+        "type": "select"
+      },
+      {
+        "name": "zip_doro_addr",
+        "type": "select"
+      },
+      {
+        "name": "zip_old_addr",
+        "type": "select"
+      },
+      {
+        "name": "zip_first_set",
+        "type": "select"
+      },
+      {
+        "name": "auto_login_use",
+        "type": "select"
+      },
+      {
+        "name": "ssl_use",
+        "type": "select"
+      },
+      {
+        "name": "ssl_port",
+        "type": "text"
+      },
+      {
+        "name": "set_sms_id",
+        "type": "text"
+      },
+      {
+        "name": "set_sms_pw",
+        "type": "text"
+      },
+      {
+        "name": "set_sms_sender",
+        "type": "text"
+      },
+      {
+        "name": "set_sms_taker",
+        "type": "text"
+      },
+      {
+        "name": "set_lms_use",
+        "type": "checkbox"
+      },
+      {
+        "name": "inspect_use",
+        "type": "checkbox"
+      },
+      {
+        "name": "inspect_sdate_ymd",
+        "type": "text"
+      },
+      {
+        "name": "inspect_sdate_h",
+        "type": "select"
+      },
+      {
+        "name": "inspect_sdate_i",
+        "type": "select"
+      },
+      {
+        "name": "inspect_edate_ymd",
+        "type": "text"
+      },
+      {
+        "name": "inspect_edate_h",
+        "type": "select"
+      },
+      {
+        "name": "inspect_edate_i",
+        "type": "select"
+      },
+      {
+        "name": "inspect_adm_apply",
+        "type": "checkbox"
+      }
+    ]
+  },
+  {
+    "slug": "config-access",
+    "title": "접근권한설정",
+    "group": "환경설정",
+    "source": "/_admin/config_access.php",
+    "kind": "settings",
+    "columns": [
+      "관리자 선택",
+      "동일권한자 선택",
+      "게시판",
+      "환경설정",
+      "회원관리",
+      "디자인관리",
+      "연혁/시설",
+      "게시판관리",
+      "배너관리",
+      "팝업관리",
+      "기타관리",
+      "로그관리"
+    ],
+    "fields": [
+      {
+        "name": "user_id",
+        "type": "select"
+      },
+      {
+        "name": "user_grp",
+        "type": "select"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "access[]",
+        "type": "checkbox"
+      }
+    ]
+  },
+  {
+    "slug": "config-levelname",
+    "title": "레벨명설정",
+    "group": "환경설정",
+    "source": "/_admin/config_levelname.php",
+    "kind": "settings",
+    "columns": [
+      "구분",
+      "입력",
+      "레벨명",
+      "레벨",
+      "레벨명",
+      "레벨",
+      "관리"
+    ],
+    "fields": [
+      {
+        "name": "ej_name",
+        "type": "text"
+      },
+      {
+        "name": "ej_level",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slug": "member",
+    "title": "회원목록",
+    "group": "회원관리",
+    "source": "/_admin/member.php",
+    "kind": "profile",
+    "columns": [
+      "상태",
+      "레벨",
+      "비밀번호초기화",
+      "이름아이디",
+      "연락처",
+      "메일주소",
+      "포인트",
+      "로그인",
+      "마지막접속가입일",
+      "관리"
+    ],
+    "fields": [
+      {
+        "name": "slev",
+        "type": "select"
+      },
+      {
+        "name": "st",
+        "type": "select"
+      },
+      {
+        "name": "sv",
+        "type": "text"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "user_status-4",
+        "type": "select"
+      },
+      {
+        "name": "user_level-4",
+        "type": "select"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "user_status-3",
+        "type": "select"
+      }
+    ]
+  },
+  {
+    "slug": "member-add",
+    "title": "회원등록",
+    "group": "회원관리",
+    "source": "/_admin/member_add.php",
+    "kind": "form",
+    "columns": [
+      "항목",
+      "입력",
+      "항목",
+      "입력",
+      "아이디",
+      "레벨",
+      "비밀번호",
+      "비밀번호 확인",
+      "이름",
+      "별명",
+      "생년월일",
+      "메일주소",
+      "성별",
+      "대표연락처",
+      "추가연락처",
+      "주소",
+      "메일수신",
+      "SMS수신",
+      "소개",
+      "회사명",
+      "사업자번호",
+      "대표자명",
+      "업태/종목",
+      "연락처",
+      "팩스",
+      "주소"
+    ],
+    "fields": [
+      {
+        "name": "user_id",
+        "type": "text"
+      },
+      {
+        "name": "user_level",
+        "type": "select"
+      },
+      {
+        "name": "user_pw",
+        "type": "password"
+      },
+      {
+        "name": "user_pw_chk",
+        "type": "password"
+      },
+      {
+        "name": "user_name",
+        "type": "text"
+      },
+      {
+        "name": "user_nick",
+        "type": "text"
+      },
+      {
+        "name": "user_birth",
+        "type": "text"
+      },
+      {
+        "name": "user_lunar",
+        "type": "checkbox"
+      },
+      {
+        "name": "user_email_id",
+        "type": "text"
+      },
+      {
+        "name": "user_email_domain",
+        "type": "text"
+      },
+      {
+        "name": "sel_email_domain",
+        "type": "select"
+      },
+      {
+        "name": "user_sex",
+        "type": "radio"
+      },
+      {
+        "name": "user_sex",
+        "type": "radio"
+      },
+      {
+        "name": "user_tel1",
+        "type": "text"
+      },
+      {
+        "name": "user_tel2",
+        "type": "text"
+      },
+      {
+        "name": "user_tel3",
+        "type": "text"
+      },
+      {
+        "name": "user_mobile1",
+        "type": "text"
+      },
+      {
+        "name": "user_mobile2",
+        "type": "text"
+      },
+      {
+        "name": "user_mobile3",
+        "type": "text"
+      },
+      {
+        "name": "user_zip",
+        "type": "text"
+      },
+      {
+        "name": "user_addr1",
+        "type": "text"
+      },
+      {
+        "name": "user_addr2",
+        "type": "text"
+      },
+      {
+        "name": "user_email_recep",
+        "type": "checkbox"
+      },
+      {
+        "name": "user_sms_recep",
+        "type": "checkbox"
+      },
+      {
+        "name": "user_memo",
+        "type": "textarea"
+      },
+      {
+        "name": "ent_name",
+        "type": "text"
+      },
+      {
+        "name": "ent_bizno_1",
+        "type": "text"
+      },
+      {
+        "name": "ent_bizno_2",
+        "type": "text"
+      },
+      {
+        "name": "ent_bizno_3",
+        "type": "text"
+      },
+      {
+        "name": "ent_ceo",
+        "type": "text"
+      },
+      {
+        "name": "ent_cb_cate",
+        "type": "text"
+      },
+      {
+        "name": "ent_rs_type",
+        "type": "text"
+      },
+      {
+        "name": "ent_contacts_1",
+        "type": "text"
+      },
+      {
+        "name": "ent_contacts_2",
+        "type": "text"
+      },
+      {
+        "name": "ent_contacts_3",
+        "type": "text"
+      },
+      {
+        "name": "ent_fax_1",
+        "type": "text"
+      },
+      {
+        "name": "ent_fax_2",
+        "type": "text"
+      },
+      {
+        "name": "ent_fax_3",
+        "type": "text"
+      },
+      {
+        "name": "ent_zipcode",
+        "type": "text"
+      },
+      {
+        "name": "ent_addr1",
+        "type": "text"
+      },
+      {
+        "name": "ent_addr2",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slug": "member-quit",
+    "title": "탈퇴회원목록",
+    "group": "회원관리",
+    "source": "/_admin/member_quit.php",
+    "kind": "profile",
+    "columns": [
+      "레벨",
+      "이름",
+      "아이디",
+      "메일주소",
+      "포인트",
+      "로그인",
+      "마지막접속가입일",
+      "관리"
+    ],
+    "fields": [
+      {
+        "name": "st",
+        "type": "select"
+      },
+      {
+        "name": "sv",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slug": "diligence",
+    "title": "근태관리",
+    "group": "회원관리",
+    "source": "/_admin/diligence.php",
+    "kind": "activity",
+    "columns": [
+      "번호",
+      "직원명",
+      "근무형태",
+      "근무일",
+      "출근/퇴근시간",
+      "근무시간",
+      "지각여부",
+      "비고",
+      "관리"
+    ],
+    "fields": [
+      {
+        "name": "dal_pos",
+        "type": "select"
+      },
+      {
+        "name": "dal_id",
+        "type": "select"
+      },
+      {
+        "name": "dal_date",
+        "type": "select"
+      },
+      {
+        "name": "sy",
+        "type": "select"
+      },
+      {
+        "name": "sm",
+        "type": "select"
+      },
+      {
+        "name": "sd",
+        "type": "select"
+      },
+      {
+        "name": "sw",
+        "type": "select"
+      }
+    ]
+  },
+  {
+    "slug": "member-point",
+    "title": "포인트내역",
+    "group": "회원관리",
+    "source": "/_admin/member_point.php",
+    "kind": "activity",
+    "columns": [
+      "회원",
+      "포인트",
+      "상세정보",
+      "등록일"
+    ],
+    "fields": [
+      {
+        "name": "gStart",
+        "type": "text"
+      },
+      {
+        "name": "gEnd",
+        "type": "text"
+      },
+      {
+        "name": "st",
+        "type": "select"
+      },
+      {
+        "name": "sv",
+        "type": "text"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      }
+    ]
+  },
+  {
+    "slug": "member-birthday",
+    "title": "회원생일",
+    "group": "회원관리",
+    "source": "/_admin/member_birthday.php",
+    "kind": "profile",
+    "columns": [
+      "이름",
+      "나이",
+      "등록생일",
+      "올해생일",
+      "음/양",
+      "살아 온 날",
+      "알림"
+    ],
+    "fields": [
+      {
+        "name": "gStart",
+        "type": "text"
+      },
+      {
+        "name": "gEnd",
+        "type": "text"
+      },
+      {
+        "name": "st",
+        "type": "select"
+      },
+      {
+        "name": "sv",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slug": "design",
+    "title": "기본설정",
+    "group": "디자인관리",
+    "source": "/_admin/design.php",
+    "kind": "settings",
+    "columns": [
+      "항목",
+      "입력값",
+      "항목",
+      "입력값",
+      "인트로",
+      "인트로 설정",
+      "전체영역",
+      "전체넓이",
+      "정렬",
+      "넓이 100% 여부",
+      "헤더영역",
+      "비주얼영역",
+      "푸터영역",
+      "메인/서브 비주얼높이",
+      "간격",
+      "비주얼과 컨텐츠",
+      "컨텐츠와 푸터",
+      "좌측설정",
+      "출력여부",
+      "전체넓이",
+      "좌측과 본문과의 간격",
+      "우측설정",
+      "출력여부",
+      "전체넓이",
+      "우측과 본문과의 간격",
+      "퀵메뉴설정",
+      "출력여부",
+      "전체넓이",
+      "상단 위치",
+      "전체영역과의 간격"
+    ],
+    "fields": [
+      {
+        "name": "s_uid",
+        "type": "select"
+      },
+      {
+        "name": "is_intro",
+        "type": "select"
+      },
+      {
+        "name": "wrap_width",
+        "type": "text"
+      },
+      {
+        "name": "wrap_align",
+        "type": "select"
+      },
+      {
+        "name": "is_header_all",
+        "type": "select"
+      },
+      {
+        "name": "is_visual_all",
+        "type": "select"
+      },
+      {
+        "name": "is_footer_all",
+        "type": "select"
+      },
+      {
+        "name": "m_visual_height",
+        "type": "text"
+      },
+      {
+        "name": "s_visual_height",
+        "type": "text"
+      },
+      {
+        "name": "conts_gap",
+        "type": "text"
+      },
+      {
+        "name": "footer_gap",
+        "type": "text"
+      },
+      {
+        "name": "is_left",
+        "type": "select"
+      },
+      {
+        "name": "left_width",
+        "type": "text"
+      },
+      {
+        "name": "left_gap",
+        "type": "text"
+      },
+      {
+        "name": "is_right",
+        "type": "select"
+      },
+      {
+        "name": "right_width",
+        "type": "text"
+      },
+      {
+        "name": "right_gap",
+        "type": "text"
+      },
+      {
+        "name": "is_quick",
+        "type": "select"
+      },
+      {
+        "name": "quick_width",
+        "type": "text"
+      },
+      {
+        "name": "quick_top",
+        "type": "text"
+      },
+      {
+        "name": "quick_gap",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slug": "design-menu",
+    "title": "메뉴설정",
+    "group": "디자인관리",
+    "source": "/_admin/design_menu.php",
+    "kind": "hierarchy",
+    "columns": [
+      "단계/메뉴명",
+      "하위생성",
+      "메뉴이미지",
+      "모듈",
+      "노출",
+      "하위연결",
+      "SSL",
+      "단페이지",
+      "사이트맵",
+      "관리"
+    ],
+    "fields": []
+  },
+  {
+    "slug": "design-menu-add",
+    "title": "메뉴등록",
+    "group": "디자인관리",
+    "source": "/_admin/design_menu_add.php",
+    "kind": "form",
+    "columns": [
+      "항목",
+      "입력값",
+      "항목",
+      "입력값",
+      "메뉴명",
+      "노출여부",
+      "하위 첫번째 메뉴연결",
+      "SSL 연결",
+      "접근제한레벨",
+      "모듈연결",
+      "링크모듈",
+      "게시판모듈",
+      "페이지모듈",
+      "교육과정분류",
+      "이미지 등록",
+      "왼쪽 타이틀 이미지",
+      "컨텐츠 타이틀 이미지",
+      "대메뉴 일반 이미지",
+      "대메뉴 오버 이미지",
+      "서브메뉴 일반 이미지",
+      "서브메뉴 오버 이미지",
+      "모듈 미사용시 하단에 직접 HTML을 입력 할 수 있습니다.",
+      "상단 이미지 영역(비주얼영역 HTML)",
+      "컨텐츠 타이틀 및현재페이지 경로 HTML",
+      "컨텐츠 영역 HTML",
+      "단페이지 여부",
+      "사이트맵 노출여부"
+    ],
+    "fields": [
+      {
+        "name": "mn_name",
+        "type": "text"
+      },
+      {
+        "name": "mn_use",
+        "type": "select"
+      },
+      {
+        "name": "mn_sub_link",
+        "type": "select"
+      },
+      {
+        "name": "mn_ssl",
+        "type": "checkbox"
+      },
+      {
+        "name": "mn_acc_lev",
+        "type": "select"
+      },
+      {
+        "name": "module_link",
+        "type": "select"
+      },
+      {
+        "name": "module_bbs",
+        "type": "select"
+      },
+      {
+        "name": "module_page",
+        "type": "select"
+      },
+      {
+        "name": "part_uid",
+        "type": "select"
+      },
+      {
+        "name": "class_uid",
+        "type": "select"
+      },
+      {
+        "name": "mn_img0",
+        "type": "file"
+      },
+      {
+        "name": "mn_img1",
+        "type": "file"
+      },
+      {
+        "name": "mn_img2",
+        "type": "file"
+      },
+      {
+        "name": "mn_img3",
+        "type": "file"
+      },
+      {
+        "name": "mn_img6",
+        "type": "file"
+      },
+      {
+        "name": "mn_img7",
+        "type": "file"
+      },
+      {
+        "name": "mn_pg_top",
+        "type": "textarea"
+      },
+      {
+        "name": "mn_pg_mid",
+        "type": "textarea"
+      },
+      {
+        "name": "mn_pg_cont",
+        "type": "textarea"
+      },
+      {
+        "name": "mn_onepage",
+        "type": "select"
+      },
+      {
+        "name": "mn_sitemap",
+        "type": "select"
+      }
+    ]
+  },
+  {
+    "slug": "design-menu-sort",
+    "title": "메뉴정렬",
+    "group": "디자인관리",
+    "source": "/_admin/design_menu_sort.php",
+    "kind": "sort",
+    "columns": [],
+    "fields": [
+      {
+        "name": "mn_sort1",
+        "type": "select"
+      },
+      {
+        "name": "mn_sort2",
+        "type": "select"
+      },
+      {
+        "name": "mn_sort3",
+        "type": "select"
+      },
+      {
+        "name": "mn_sort4",
+        "type": "select"
+      },
+      {
+        "name": "mn_sort5",
+        "type": "select"
+      }
+    ]
+  },
+  {
+    "slug": "op-menu",
+    "title": "운영대장설정",
+    "group": "디자인관리",
+    "source": "/_admin/op_menu.php",
+    "kind": "hierarchy",
+    "columns": [
+      "단계/메뉴명",
+      "하위생성",
+      "구분표기",
+      "과정표기",
+      "구분값",
+      "과정표기값",
+      "경로",
+      "넓이",
+      "높이",
+      "접근권한",
+      "사용",
+      "관리"
+    ],
+    "fields": []
+  },
+  {
+    "slug": "op-menu-add",
+    "title": "운영대장등록",
+    "group": "디자인관리",
+    "source": "/_admin/op_menu_add.php",
+    "kind": "form",
+    "columns": [
+      "항목",
+      "입력값",
+      "항목",
+      "입력값",
+      "메뉴명",
+      "노출여부"
+    ],
+    "fields": [
+      {
+        "name": "op_title0",
+        "type": "text"
+      },
+      {
+        "name": "op_use",
+        "type": "select"
+      }
+    ]
+  },
+  {
+    "slug": "op-link-add",
+    "title": "운영대장링크등록",
+    "group": "디자인관리",
+    "source": "/_admin/op_link_add.php",
+    "kind": "form",
+    "columns": [
+      "항목",
+      "입력값",
+      "항목",
+      "입력값",
+      "링크명",
+      "링크주소",
+      "번호",
+      "링크명",
+      "링크주소",
+      "관리"
+    ],
+    "fields": [
+      {
+        "name": "op_title",
+        "type": "text"
+      },
+      {
+        "name": "op_link",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slug": "op-menu-sort",
+    "title": "운영대장정렬",
+    "group": "디자인관리",
+    "source": "/_admin/op_menu_sort.php",
+    "kind": "sort",
+    "columns": [],
+    "fields": [
+      {
+        "name": "op_sort1",
+        "type": "select"
+      },
+      {
+        "name": "op_sort2",
+        "type": "select"
+      },
+      {
+        "name": "op_sort3",
+        "type": "select"
+      }
+    ]
+  },
+  {
+    "slug": "page",
+    "title": "페이지목록",
+    "group": "디자인관리",
+    "source": "/_admin/page.php",
+    "kind": "list",
+    "columns": [
+      "페이지명",
+      "관리"
+    ],
+    "fields": [
+      {
+        "name": "st",
+        "type": "select"
+      },
+      {
+        "name": "sv",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slug": "page-add",
+    "title": "페이지등록",
+    "group": "디자인관리",
+    "source": "/_admin/page_add.php",
+    "kind": "form",
+    "columns": [
+      "페이지명",
+      "페이지내용"
+    ],
+    "fields": [
+      {
+        "name": "pg_title",
+        "type": "text"
+      },
+      {
+        "name": "pg_conts",
+        "type": "textarea"
+      }
+    ]
+  },
+  {
+    "slug": "history",
+    "title": "연혁목록",
+    "group": "연혁/시설",
+    "source": "/_admin/history.php",
+    "kind": "timeline",
+    "columns": [
+      "연",
+      "월",
+      "일",
+      "연혁",
+      "출력여부",
+      "관리"
+    ],
+    "fields": [
+      {
+        "name": "yy",
+        "type": "select"
+      },
+      {
+        "name": "st",
+        "type": "select"
+      },
+      {
+        "name": "sv",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slug": "history-add",
+    "title": "연혁등록",
+    "group": "연혁/시설",
+    "source": "/_admin/history_add.php",
+    "kind": "form",
+    "columns": [
+      "폼추가",
+      "연혁"
+    ],
+    "fields": [
+      {
+        "name": "hs_year[]",
+        "type": "select"
+      },
+      {
+        "name": "hs_month[]",
+        "type": "select"
+      },
+      {
+        "name": "hs_day[]",
+        "type": "select"
+      },
+      {
+        "name": "hs_text[]",
+        "type": "text"
+      },
+      {
+        "name": "hs_use[]",
+        "type": "select"
+      },
+      {
+        "name": "hs_year[]",
+        "type": "select"
+      },
+      {
+        "name": "hs_month[]",
+        "type": "select"
+      },
+      {
+        "name": "hs_day[]",
+        "type": "select"
+      },
+      {
+        "name": "hs_text[]",
+        "type": "text"
+      },
+      {
+        "name": "hs_use[]",
+        "type": "select"
+      },
+      {
+        "name": "hs_year[]",
+        "type": "select"
+      },
+      {
+        "name": "hs_month[]",
+        "type": "select"
+      },
+      {
+        "name": "hs_day[]",
+        "type": "select"
+      },
+      {
+        "name": "hs_text[]",
+        "type": "text"
+      },
+      {
+        "name": "hs_use[]",
+        "type": "select"
+      },
+      {
+        "name": "hs_year[]",
+        "type": "select"
+      },
+      {
+        "name": "hs_month[]",
+        "type": "select"
+      },
+      {
+        "name": "hs_day[]",
+        "type": "select"
+      },
+      {
+        "name": "hs_text[]",
+        "type": "text"
+      },
+      {
+        "name": "hs_use[]",
+        "type": "select"
+      },
+      {
+        "name": "hs_year[]",
+        "type": "select"
+      },
+      {
+        "name": "hs_month[]",
+        "type": "select"
+      },
+      {
+        "name": "hs_day[]",
+        "type": "select"
+      },
+      {
+        "name": "hs_text[]",
+        "type": "text"
+      },
+      {
+        "name": "hs_use[]",
+        "type": "select"
+      }
+    ]
+  },
+  {
+    "slug": "facility",
+    "title": "시설목록",
+    "group": "연혁/시설",
+    "source": "/_admin/facility.php",
+    "kind": "gallery",
+    "columns": [],
+    "fields": [
+      {
+        "name": "st",
+        "type": "select"
+      },
+      {
+        "name": "sv",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slug": "facility-add",
+    "title": "시설등록",
+    "group": "연혁/시설",
+    "source": "/_admin/facility_add.php",
+    "kind": "form",
+    "columns": [
+      "폼추가",
+      "시설"
+    ],
+    "fields": [
+      {
+        "name": "fc_img[]",
+        "type": "file"
+      },
+      {
+        "name": "fc_text[]",
+        "type": "text"
+      },
+      {
+        "name": "fc_use[]",
+        "type": "select"
+      },
+      {
+        "name": "fc_img[]",
+        "type": "file"
+      },
+      {
+        "name": "fc_text[]",
+        "type": "text"
+      },
+      {
+        "name": "fc_use[]",
+        "type": "select"
+      },
+      {
+        "name": "fc_img[]",
+        "type": "file"
+      },
+      {
+        "name": "fc_text[]",
+        "type": "text"
+      },
+      {
+        "name": "fc_use[]",
+        "type": "select"
+      },
+      {
+        "name": "fc_img[]",
+        "type": "file"
+      },
+      {
+        "name": "fc_text[]",
+        "type": "text"
+      },
+      {
+        "name": "fc_use[]",
+        "type": "select"
+      },
+      {
+        "name": "fc_img[]",
+        "type": "file"
+      },
+      {
+        "name": "fc_text[]",
+        "type": "text"
+      },
+      {
+        "name": "fc_use[]",
+        "type": "select"
+      }
+    ]
+  },
+  {
+    "slug": "jboard",
+    "title": "게시판목록",
+    "group": "게시판관리",
+    "source": "/_admin/jboard.php",
+    "kind": "list",
+    "columns": [
+      "게시판코드",
+      "게시판명",
+      "사용영역",
+      "사용여부",
+      "사용권한",
+      "포인트",
+      "생성일",
+      "관리",
+      "리플",
+      "코멘트",
+      "목록",
+      "쓰기",
+      "보기",
+      "리플",
+      "코멘트",
+      "쓰기",
+      "코멘트",
+      "추천"
+    ],
+    "fields": [
+      {
+        "name": "st",
+        "type": "select"
+      },
+      {
+        "name": "sv",
+        "type": "text"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      }
+    ]
+  },
+  {
+    "slug": "jboard-add",
+    "title": "게시판등록",
+    "group": "게시판관리",
+    "source": "/_admin/jboard_add.php",
+    "kind": "form",
+    "columns": [
+      "항목",
+      "입력폼",
+      "항목",
+      "입력폼",
+      "게시판코드",
+      "게시판명",
+      "게시판타입",
+      "사용영역",
+      "스킨설정",
+      "게시판 사용여부",
+      "인클루드 동일적용",
+      "상단인클루드",
+      "상단HTML",
+      "하단HTML",
+      "하단인클루드",
+      "항목",
+      "입력폼",
+      "항목",
+      "입력폼",
+      "상세설정 동일적용",
+      "분류",
+      "게시판영역 사이즈",
+      "게시판영역 정렬",
+      "리플 사용여부",
+      "코멘트 사용여부",
+      "첨부파일수",
+      "첨부파일용량",
+      "링크연결수",
+      "제목자르기",
+      "페이지당 게시물 수",
+      "링크 출력수",
+      "갤러리 한줄당 출력 수",
+      "본문 이미지 제한",
+      "이미지 가로사이즈",
+      "이미지 세로사이즈",
+      "새글 아이콘",
+      "HOT 아이콘",
+      "글쓰기 포인트",
+      "코멘트 포인트",
+      "추천 포인트",
+      "삭제시 포인트 차감",
+      "항목",
+      "입력폼",
+      "항목",
+      "입력폼",
+      "권한설정 동일적용",
+      "공지쓰기 권한",
+      "비밀글쓰기 권한",
+      "목록보기 권한",
+      "글쓰기 권한",
+      "글보기 권한",
+      "리플달기 권한",
+      "코멘트쓰기 권한",
+      "다운로드 권한"
+    ],
+    "fields": [
+      {
+        "name": "ej_code",
+        "type": "text"
+      },
+      {
+        "name": "ej_name",
+        "type": "text"
+      },
+      {
+        "name": "ej_type",
+        "type": "select"
+      },
+      {
+        "name": "ej_intra",
+        "type": "select"
+      },
+      {
+        "name": "ej_skin",
+        "type": "select"
+      },
+      {
+        "name": "ej_use",
+        "type": "select"
+      },
+      {
+        "name": "ej_include_same",
+        "type": "select"
+      },
+      {
+        "name": "ej_head_inc",
+        "type": "text"
+      },
+      {
+        "name": "ej_head_html",
+        "type": "textarea"
+      },
+      {
+        "name": "ej_foot_html",
+        "type": "textarea"
+      },
+      {
+        "name": "ej_foot_inc",
+        "type": "text"
+      },
+      {
+        "name": "ej_detail_same",
+        "type": "select"
+      },
+      {
+        "name": "ej_cate",
+        "type": "textarea"
+      },
+      {
+        "name": "ej_tbl_width",
+        "type": "text"
+      },
+      {
+        "name": "ej_tbl_align",
+        "type": "select"
+      },
+      {
+        "name": "ej_reply_use",
+        "type": "select"
+      },
+      {
+        "name": "ej_comment_use",
+        "type": "select"
+      },
+      {
+        "name": "ej_upfile_cnt",
+        "type": "text"
+      },
+      {
+        "name": "ej_filesize_limit",
+        "type": "text"
+      },
+      {
+        "name": "ej_link_cnt",
+        "type": "text"
+      },
+      {
+        "name": "ej_title_limit",
+        "type": "text"
+      },
+      {
+        "name": "ej_page_no",
+        "type": "text"
+      },
+      {
+        "name": "ej_link_no",
+        "type": "text"
+      },
+      {
+        "name": "ej_img_cnt",
+        "type": "text"
+      },
+      {
+        "name": "ej_img_width_limit",
+        "type": "text"
+      },
+      {
+        "name": "ej_img_width",
+        "type": "text"
+      },
+      {
+        "name": "ej_img_height",
+        "type": "text"
+      },
+      {
+        "name": "ej_new_icon",
+        "type": "text"
+      },
+      {
+        "name": "ej_hot_cnt",
+        "type": "text"
+      },
+      {
+        "name": "ej_posting_point",
+        "type": "text"
+      },
+      {
+        "name": "ej_comment_point",
+        "type": "text"
+      },
+      {
+        "name": "ej_recomm_point",
+        "type": "text"
+      },
+      {
+        "name": "ej_point_delete",
+        "type": "checkbox"
+      },
+      {
+        "name": "ej_access_same",
+        "type": "select"
+      },
+      {
+        "name": "ej_notice_lev",
+        "type": "select"
+      },
+      {
+        "name": "ej_secret_lev",
+        "type": "select"
+      },
+      {
+        "name": "ej_access_list",
+        "type": "select"
+      },
+      {
+        "name": "ej_access_write",
+        "type": "select"
+      },
+      {
+        "name": "ej_access_view",
+        "type": "select"
+      },
+      {
+        "name": "ej_access_reply",
+        "type": "select"
+      },
+      {
+        "name": "ej_access_comment",
+        "type": "select"
+      },
+      {
+        "name": "ej_access_download",
+        "type": "select"
+      }
+    ]
+  },
+  {
+    "slug": "banner",
+    "title": "배너목록",
+    "group": "배너관리",
+    "source": "/_admin/banner.php",
+    "kind": "gallery",
+    "columns": [
+      "이미지",
+      "배너명/링크",
+      "배너위치",
+      "서브위치",
+      "플로팅위치",
+      "상태",
+      "관리"
+    ],
+    "fields": [
+      {
+        "name": "st",
+        "type": "select"
+      },
+      {
+        "name": "sv",
+        "type": "text"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      }
+    ]
+  },
+  {
+    "slug": "banner-add",
+    "title": "배너등록",
+    "group": "배너관리",
+    "source": "/_admin/banner_add.php",
+    "kind": "form",
+    "columns": [
+      "항목",
+      "입력값",
+      "항목",
+      "입력값",
+      "배너코드",
+      "배너명",
+      "배너위치",
+      "이미지",
+      "플로팅 위치",
+      "링크",
+      "링크타겟",
+      "설명",
+      "사용유무"
+    ],
+    "fields": [
+      {
+        "name": "b_code",
+        "type": "text"
+      },
+      {
+        "name": "b_name",
+        "type": "text"
+      },
+      {
+        "name": "b_pos",
+        "type": "select"
+      },
+      {
+        "name": "b_sub",
+        "type": "select"
+      },
+      {
+        "name": "b_img",
+        "type": "file"
+      },
+      {
+        "name": "b_img1",
+        "type": "file"
+      },
+      {
+        "name": "b_img2",
+        "type": "file"
+      },
+      {
+        "name": "float_x",
+        "type": "text"
+      },
+      {
+        "name": "float_y",
+        "type": "text"
+      },
+      {
+        "name": "b_url",
+        "type": "text"
+      },
+      {
+        "name": "b_target",
+        "type": "select"
+      },
+      {
+        "name": "b_memo",
+        "type": "textarea"
+      },
+      {
+        "name": "b_use",
+        "type": "checkbox"
+      }
+    ]
+  },
+  {
+    "slug": "banner-sort",
+    "title": "배너순서변경",
+    "group": "배너관리",
+    "source": "/_admin/banner_sort.php",
+    "kind": "sort",
+    "columns": [],
+    "fields": [
+      {
+        "name": "bann_pos",
+        "type": "select"
+      },
+      {
+        "name": "bann_sub",
+        "type": "select"
+      },
+      {
+        "name": "bann_list",
+        "type": "select"
+      }
+    ]
+  },
+  {
+    "slug": "popup",
+    "title": "팝업목록",
+    "group": "팝업관리",
+    "source": "/_admin/popup.php",
+    "kind": "gallery",
+    "columns": [
+      "제목",
+      "위치",
+      "형태",
+      "형식",
+      "상태",
+      "관리"
+    ],
+    "fields": [
+      {
+        "name": "st",
+        "type": "select"
+      },
+      {
+        "name": "sv",
+        "type": "text"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      }
+    ]
+  },
+  {
+    "slug": "popup-add",
+    "title": "팝업등록",
+    "group": "팝업관리",
+    "source": "/_admin/popup_add.php",
+    "kind": "form",
+    "columns": [
+      "항목",
+      "입력값",
+      "항목",
+      "입력값",
+      "팝업코드",
+      "제목",
+      "팝업형태",
+      "내용형식",
+      "팝업위치",
+      "상단위치",
+      "좌측위치",
+      "가로사이즈",
+      "세로사이즈",
+      "팝업시작일",
+      "팝업종료일",
+      "사용유무",
+      "항목",
+      "입력값",
+      "팝업내용실제 팝업에서 보여지는게 다를 수 있으니 등록 후 꼭 확인해 보세요.",
+      "항목",
+      "입력값",
+      "이미지",
+      "링크"
+    ],
+    "fields": [
+      {
+        "name": "p_code",
+        "type": "text"
+      },
+      {
+        "name": "p_title",
+        "type": "text"
+      },
+      {
+        "name": "p_window",
+        "type": "radio"
+      },
+      {
+        "name": "p_window",
+        "type": "radio"
+      },
+      {
+        "name": "p_type",
+        "type": "radio"
+      },
+      {
+        "name": "p_type",
+        "type": "radio"
+      },
+      {
+        "name": "p_pos",
+        "type": "select"
+      },
+      {
+        "name": "p_top",
+        "type": "text"
+      },
+      {
+        "name": "p_left",
+        "type": "text"
+      },
+      {
+        "name": "p_width",
+        "type": "text"
+      },
+      {
+        "name": "p_height",
+        "type": "text"
+      },
+      {
+        "name": "p_start",
+        "type": "text"
+      },
+      {
+        "name": "p_end",
+        "type": "text"
+      },
+      {
+        "name": "p_use",
+        "type": "checkbox"
+      },
+      {
+        "name": "p_content",
+        "type": "textarea"
+      },
+      {
+        "name": "p_img",
+        "type": "file"
+      },
+      {
+        "name": "p_link",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slug": "jlog",
+    "title": "전체로그",
+    "group": "로그관리",
+    "source": "/_admin/jlog.php",
+    "kind": "dashboard",
+    "columns": [
+      "회원정보/접속IP",
+      "시스템",
+      "검색어",
+      "시스템 상세정보",
+      "날짜"
+    ],
+    "fields": [
+      {
+        "name": "st",
+        "type": "select"
+      },
+      {
+        "name": "sv",
+        "type": "text"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      },
+      {
+        "name": "All[]",
+        "type": "checkbox"
+      }
+    ]
+  },
+  {
+    "slug": "jlog-year",
+    "title": "연도별",
+    "group": "로그관리",
+    "source": "/_admin/jlog_year.php",
+    "kind": "statistics",
+    "columns": [
+      "연도",
+      "그래프",
+      "로그수/백분율"
+    ],
+    "fields": []
+  },
+  {
+    "slug": "jlog-month",
+    "title": "월별",
+    "group": "로그관리",
+    "source": "/_admin/jlog_month.php",
+    "kind": "statistics",
+    "columns": [
+      "월",
+      "그래프",
+      "로그수/백분율"
+    ],
+    "fields": [
+      {
+        "name": "yy",
+        "type": "select"
+      }
+    ]
+  },
+  {
+    "slug": "jlog-day",
+    "title": "일별",
+    "group": "로그관리",
+    "source": "/_admin/jlog_day.php",
+    "kind": "statistics",
+    "columns": [
+      "일",
+      "그래프",
+      "로그수/백분율"
+    ],
+    "fields": [
+      {
+        "name": "yy",
+        "type": "select"
+      },
+      {
+        "name": "mm",
+        "type": "select"
+      }
+    ]
+  },
+  {
+    "slug": "jlog-hour",
+    "title": "시간대별",
+    "group": "로그관리",
+    "source": "/_admin/jlog_hour.php",
+    "kind": "statistics",
+    "columns": [
+      "시간대",
+      "그래프",
+      "로그수/백분율"
+    ],
+    "fields": [
+      {
+        "name": "yy",
+        "type": "select"
+      },
+      {
+        "name": "mm",
+        "type": "select"
+      },
+      {
+        "name": "dd",
+        "type": "select"
+      }
+    ]
+  },
+  {
+    "slug": "jlog-referrer",
+    "title": "상세로그정보",
+    "group": "로그관리",
+    "source": "/_admin/jlog_referrer.php",
+    "kind": "statistics",
+    "columns": [
+      "이름(아이디)",
+      "그래프",
+      "횟수/백분율"
+    ],
+    "fields": [
+      {
+        "name": "yy",
+        "type": "select"
+      },
+      {
+        "name": "mm",
+        "type": "select"
+      },
+      {
+        "name": "dd",
+        "type": "select"
+      }
+    ]
+  },
+  {
+    "slug": "sms-list",
+    "title": "SMS발송목록",
+    "group": "기타관리",
+    "source": "/_admin/sms_list.php",
+    "kind": "activity",
+    "columns": [],
+    "fields": []
+  },
+  {
+    "slug": "webftp",
+    "title": "웹FTP",
+    "group": "디자인관리",
+    "source": "/_admin/webftp.php",
+    "kind": "files",
+    "columns": ["폴더명 / 파일명", "다운로드", "크기", "등록/생성일"],
+    "fields": []
+  }
+]

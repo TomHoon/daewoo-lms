@@ -5,5 +5,8 @@ export interface CourseRecord {
   trainingCode: string; courseName: string; courseCategory: string; recruitmentType: string;
   startDate: string; endDate: string; capacity: number | null; enrolled: number;
   views: number; ledgerVisible: boolean; imageName: string;
+  formValues?: CourseFormValues;
+  additionalImageNames?: string[][];
 }
 export interface CourseCatalog { fields: TrainingField[]; programs: TrainingProgram[]; courses: CourseRecord[] }
+import type { CourseFormValues } from './course';

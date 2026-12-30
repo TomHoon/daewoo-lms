@@ -1,5 +1,4 @@
-import type { CourseFormValues, CourseSavePayload } from '@/types/course';
-import { courseFromPayload, readCatalog, writeCatalog } from './courseCatalog';
+import type { CourseFormValues } from '@/types/course';
 
 export const teacherOptions = [
   { id: 't1', name: '김도윤' }, { id: 't2', name: '이서연' }, { id: 't3', name: '박지훈' },
@@ -9,12 +8,4 @@ export const teacherOptions = [
 ];
 
 // 업무 정책이 확정되면 이 목록에서 필수 항목을 지정합니다.
-export const requiredCourseFields: (keyof CourseFormValues)[] = [];
-
-export async function saveCourseMock(payload: CourseSavePayload): Promise<{ id: string }> {
-  await new Promise(resolve => setTimeout(resolve, 350));
-  const course = courseFromPayload(payload);
-  const catalog = readCatalog();
-  writeCatalog({ ...catalog, courses: [course, ...catalog.courses] });
-  return { id: course.id };
-}
+export const requiredCourseFields: (keyof CourseFormValues)[] = ['occupationId', 'programId', 'courseName'];

@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { requiredCourseFields, saveCourseMock } from '@/mocks/courseMock';
+import { requiredCourseFields } from '@/mocks/courseMock';
 import { sanitizeCourseHtml } from '@/lib/sanitizeCourseHtml';
 import type { CourseFormErrors, CourseFormValues, CourseSavePayload, ImageGroup, UploadedImage } from '@/types/course';
 
@@ -16,7 +16,7 @@ export function initialCourseValues(): CourseFormValues {
     classStartTime: '', classEndTime: '', dailyHours: null, classDays: null, capacity: null,
     weekdays: ['월', '화', '수', '목', '금'], location: '', leadTeacherId: '', teacherIds: [], hrdLink: '',
     customFields: Array.from({ length: 4 }, () => ({ name: '', value: '' })),
-    contents: [{ title: '과정소개', content: '', sortOrder: 0 }, { title: '지원자격', content: '', sortOrder: 1 }],
+    contents: ['과정소개', '지원자격', '교육비/환급금액', '교육내용', '수료 후 진로', '관련자격증', '신청방법 및 제출서류', '', '', ''].map((title, sortOrder) => ({ title, content: '', sortOrder })),
   };
 }
 
@@ -96,7 +96,7 @@ export function useCourseForm(initialValues: CourseFormValues = initialCourseVal
     return next;
   }
 
-  async function save(saveHandler: (payload: CourseSavePayload) => Promise<unknown> = saveCourseMock) {
+  async function save(saveHandler: (payload: CourseSavePayload) => Promise<unknown>) {
     const payload: CourseSavePayload = {
       ...values,
       contents: values.contents.map(item => ({ ...item, content: sanitizeCourseHtml(item.content) })),
